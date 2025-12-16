@@ -10,4 +10,7 @@ readme = "README.md"
 requires-python = ">=3.8"
 
 [project.scripts]
-christmastree = "christmastree:main"
+christmastree = "christmastree.main:main"
+
+[tool.setuptools]
+packages = ["christmastree"]
