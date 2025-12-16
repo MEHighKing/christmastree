@@ -2,7 +2,10 @@
 
 A festive, animated Christmas tree for your terminal, written in Python.
 
-![A video clip of the christmas tree animation](./assets/christmastree.mp4)
+
+https://github.com/user-attachments/assets/1a0fc10a-ec88-495d-a873-2cffcd52efff
+
+
 
 ## Features
 
