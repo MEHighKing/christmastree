@@ -2,7 +2,7 @@
 
 A festive, animated Christmas tree for your terminal, written in Python.
 
-![Screenshot of the christmas tree animation](https://raw.githubusercontent.com/sreenathv/myProjects/main/christmastree/christmastree.png)
+![A video clip of the christmas tree animation](./assets/christmastree.mp4)
 
 ## Features
 
@@ -14,6 +14,7 @@ A festive, animated Christmas tree for your terminal, written in Python.
 
 - Python 3.8+
 - [pipx](https://pypa.github.io/pipx/)
+- Nerd Fonts
 
 You can install `pipx` using pip:
 ```bash
@@ -28,8 +29,8 @@ The recommended way to install is using `pipx`.
 
 1.  Clone this repository and navigate into the project's root directory (where `pyproject.toml` is located).
     ```bash
-    git clone <repository_url>
-    cd christmastree-project-root
+    git clone https://github.com/MEHighKing/christmastree.git
+    cd christmastree
     ```
 2.  Install using `pipx`:
     ```bash
@@ -37,6 +38,16 @@ The recommended way to install is using `pipx`.
     # and makes the command available system-wide.
     pipx install .
     ```
+    
+### Use without Installation
+
+After entering the directory, use the command:
+
+```
+python -m christmastree
+```
+
+In Ubuntu, `python3` should be used.
 
 ### Alternative for Developers
 
